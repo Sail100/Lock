@@ -1,0 +1,6 @@
+{
+    "aliases": {
+        "games": "./src/games",
+        "src": "./src/"
+    }
+}

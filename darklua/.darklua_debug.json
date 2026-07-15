@@ -1,0 +1,18 @@
+{
+	"generator": {
+		"name": "dense",
+		"column_span": 15
+	},
+    "bundle": {
+        "modules_identifier": "__DIST",
+        "require_mode": {
+			"name": "path",
+			"use_luau_configuration": true
+		}
+    },
+    "rules": [
+		"remove_spaces",
+		"remove_types",
+		"compute_expression"
+    ]
+}

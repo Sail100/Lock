@@ -1,0 +1,33 @@
+{
+    "openComposedOutput": false,
+    "deployment": {
+        "enabled": false,
+        "github": {}
+    },
+
+    "defaultconfig": "Debug",
+
+    "configs": [
+        {
+            "name": "Release",
+
+            "promptVersion": false,
+            "promptDeploy": false,
+
+            "watermark": "darklua/header.luau",
+            "darkluaConfig": "darklua/.darklua.json",
+            "input": "src/main.luau",
+            "output": "release/release.luau"
+        },
+        {
+            "name": "Debug",
+
+            "promptVersion": false,
+            "promptDeploy": false,
+
+            "darkluaConfig": "darklua/.darklua_debug.json",
+            "input": "src/main.luau",
+            "output": "release/developer.luau"
+        }
+    ]
+}

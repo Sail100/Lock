@@ -1,0 +1,15 @@
+{
+    "luau-lsp.types.definitionFiles": [
+        "./.globals/environment.d.luau",
+    ],
+    "luau-lsp.sourcemap.enabled": false,
+    "luau-lsp.completion.autocompleteEnd": true,
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": "\\.luau$",
+                "cmd": ".\\lune.exe run darklua/build.luau darklua/.pcmp.json"
+            }
+        ]
+    }
+}
