@@ -64,7 +64,7 @@ return function(api)
                             continue
                         end
 
-                        if v.Character:GetAttribute("TeamColor") == teamcolor then
+                        if v.Character:GetAttribute('TeamColor') == teamcolor then
                             table.insert(teammates, v);
                         else
                             table.insert(enemies, v)
